@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1081,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-119",
+  "project": "seo-services-toowoomba-before-you-start-312735b5945bdc13c131aa9",
+  "parent_t1_ref": "toowoombaseo-160",
+  "node_role": "feeder",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba before you start",
+  "intended_url": "https://sitesau.github.io/toowoombaseo-119/",
+  "tier": "T2",
+  "writeback_nonce": "b2600798f35a49b5",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/seo-services-toowoomba-glossary-59eea0b7eae1eefdd0d1cba1eb91f4a/",
+      "anchor": "Seo Services Toowoomba Glossary: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
